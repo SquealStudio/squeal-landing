@@ -89,3 +89,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://squealstudio.ru/sitemap.xml

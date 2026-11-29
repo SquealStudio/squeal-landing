@@ -1,195 +1,250 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Squeal Studio | ML, Software & Game Development</title>
-<meta name="description" content="Squeal Studio builds edge-first Russian language models and software. Small models, real speech, no cloud — 28M-parameter models that run at the edge.">
-<meta name="robots" content="index, follow">
-<link rel="alternate" type="text/plain" href="https://squealstudio.ru/llms.txt" title="llms.txt">
-<link rel="canonical" href="https://squealstudio.ru/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Squeal Studio">
-<meta property="og:title" content="Squeal Studio | ML, Software & Game Development">
-<meta property="og:description" content="Squeal Studio builds edge-first Russian language models and software. Small models, real speech, no cloud.">
-<meta property="og:url" content="https://squealstudio.ru">
-<meta property="og:image" content="https://squealstudio.ru/og-image.png">
-<meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="ru_RU">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Squeal Studio | ML, Software & Game Development">
-<meta name="twitter:description" content="Squeal Studio builds edge-first Russian language models and software. Small models, real speech, no cloud.">
-<meta name="twitter:image" content="https://squealstudio.ru/og-image.png">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Squeal Studio",
-  "alternateName": ["SquealStudio", "squeal_ai_", "Squeal-Studio"],
-  "url": "https://squealstudio.ru",
-  "description": "Squeal Studio builds edge-first Russian language models and software.",
-  "sameAs": [
-    "https://huggingface.co/Squeal-Studio",
-    "https://x.com/SquealStudio",
-    "https://www.reddit.com/u/SquealStudio",
-    "https://www.reddit.com/r/squealstudio",
-    "https://bsky.app/profile/squealstudio.bsky.social",
-    "https://gamejolt.com/@SquealStudio",
-    "https://discord.gg/2kVpD5VD4"
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Squeal Studio | ML, Software &amp; Game Development</title>
+  <meta name="description" content="Squeal Studio builds edge-first Russian language models and software. Small models, real speech, no cloud: 58M-parameter models that run at the edge." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="alternate icon" href="favicon.ico" />
+  <link rel="alternate" type="text/plain" href="https://squealstudio.ru/llms.txt" title="llms.txt" />
+  <link rel="canonical" href="https://squealstudio.ru/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Squeal Studio" />
+  <meta property="og:title" content="Squeal Studio | ML, Software &amp; Game Development" />
+  <meta property="og:description" content="Squeal Studio builds edge-first Russian language models and software. Small models, real speech, no cloud." />
+  <meta property="og:url" content="https://squealstudio.ru" />
+  <meta property="og:image" content="https://squealstudio.ru/og-image.png" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ru_RU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Squeal Studio | ML, Software &amp; Game Development" />
+  <meta name="twitter:description" content="Squeal Studio builds edge-first Russian language models and software. Small models, real speech, no cloud." />
+  <meta name="twitter:image" content="https://squealstudio.ru/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Squeal Studio",
+    "alternateName": ["SquealStudio", "squeal_ai_", "Squeal-Studio"],
+    "url": "https://squealstudio.ru",
+    "description": "Squeal Studio builds edge-first Russian language models and software.",
+    "sameAs": [
+      "https://huggingface.co/Squeal-Studio",
+      "https://x.com/SquealStudio",
+      "https://www.reddit.com/u/SquealStudio",
+      "https://www.reddit.com/r/squealstudio",
+      "https://bsky.app/profile/squealstudio.bsky.social",
+      "https://gamejolt.com/@SquealStudio",
+      "https://discord.gg/2kVpD5VD4"
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=block" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <noscript><style>.fade-up{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
-<section class="hero">
-  <div class="bg-dots"></div>
-  <div class="floaters">
-    <span class="floater" style="top:14%; left:6%; font-size:1.4rem;">◇</span>
-    <span class="floater" style="top:64%; left:12%; animation-delay:-3s;">△</span>
-    <span class="floater" style="top:22%; left:44%; animation-delay:-5s; font-size:0.8rem;">◇</span>
-    <span class="floater" style="top:78%; left:38%; animation-delay:-1.5s;">△</span>
-    <span class="floater" style="top:10%; right:8%; animation-delay:-4s;">◇</span>
-    <span class="floater" style="top:70%; right:14%; animation-delay:-2s; font-size:0.9rem;">△</span>
-  </div>
-
-  <nav>
-    <div class="logo">
-      <svg class="mark" viewBox="35 20 70 70" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="squealGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#8B7CFF" />
-            <stop offset="100%" stop-color="#FF5A2E" />
-          </linearGradient>
-        </defs>
-        <g transform="translate(10, 2)" fill="url(#squealGradient)" stroke="#1a1820" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M 35 45 L 30 25 L 48 35" />
-          <path d="M 85 45 L 90 25 L 72 35" />
-          <path d="M 35 45 C 30 65, 40 85, 60 85 C 80 85, 90 65, 85 45 C 80 32, 40 32, 35 45 Z" />
-          <path d="M 48 62 Q 60 56 72 62 Q 75 72 60 76 Q 45 72 48 62 Z" />
-          <line x1="56" y1="67" x2="56" y2="69" stroke-width="2" />
-          <line x1="64" y1="67" x2="64" y2="69" stroke-width="2" />
-          <polygon points="36,44 56,42 54,54 40,54" fill="#0B0A10" stroke="#1a1820" stroke-width="1" />
-          <polygon points="84,44 64,42 66,54 80,54" fill="#0B0A10" stroke="#1a1820" stroke-width="1" />
-          <line x1="54" y1="44" x2="66" y2="44" stroke="#1a1820" stroke-width="1.5" />
-        </g>
-      </svg>
-      SQUEAL STUDIO
+  <section class="hero">
+    <div class="ascii-hero-wrap" aria-hidden="true">
+      <canvas class="ascii-canvas" id="asciiCanvas"></canvas>
+      <div class="ascii-vignette"></div>
     </div>
-    <div class="nav-mid">
-      <a href="#models">MODELS</a>
-      <a href="https://chat.squealstudio.ru">CHAT</a>
-      <a href="#philosophy">PHILOSOPHY</a>
-    </div>
-    <a href="https://chat.squealstudio.ru" class="nav-cta">TRY IT</a>
-  </nav>
 
-  <div class="hero-grid">
-    <div class="hero-left fade-up">
-      <span class="eyebrow">28M params · runs at the edge</span>
-      <h1>Small models.<br>Real speech.<br>No cloud.</h1>
-      <p class="lede">Squeal Studio builds Russian-first language models small enough to run on the device already in your pocket — no API key, no data center, no bill that scales with usage.</p>
-      <div class="hero-ctas">
-        <a href="https://chat.squealstudio.ru" class="btn primary">Try it in your browser</a>
-        <a href="#models" class="btn ghost">See the models</a>
+    <nav>
+      <div class="logo">
+        <svg class="mark" viewBox="35 20 70 70" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="squealGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8B7CFF" />
+              <stop offset="100%" stop-color="#FF5A2E" />
+            </linearGradient>
+          </defs>
+          <g transform="translate(10, 2)" fill="url(#squealGradient)" stroke="#1a1820" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M 35 45 L 30 25 L 48 35" />
+            <path d="M 85 45 L 90 25 L 72 35" />
+            <path d="M 35 45 C 30 65, 40 85, 60 85 C 80 85, 90 65, 85 45 C 80 32, 40 32, 35 45 Z" />
+            <path d="M 48 62 Q 60 56 72 62 Q 75 72 60 76 Q 45 72 48 62 Z" />
+            <line x1="56" y1="67" x2="56" y2="69" stroke-width="2" />
+            <line x1="64" y1="67" x2="64" y2="69" stroke-width="2" />
+            <polygon points="36,44 56,42 54,54 40,54" fill="#0B0A10" stroke="#1a1820" stroke-width="1" />
+            <polygon points="84,44 64,42 66,54 80,54" fill="#0B0A10" stroke="#1a1820" stroke-width="1" />
+            <line x1="54" y1="44" x2="66" y2="44" stroke="#1a1820" stroke-width="1.5" />
+          </g>
+        </svg>
+        SQUEAL STUDIO
       </div>
-      <div class="hero-stats">
-        <div class="stat"><b class="signal">28M</b><span>parameters</span></div>
-        <div class="stat"><b>1,024</b><span>token context</span></div>
-        <div class="stat"><b class="violet">Apache 2.0</b><span>license</span></div>
+      <div class="nav-mid">
+        <a href="#models">MODELS</a>
+        <a href="https://chat.squealstudio.ru">CHAT</a>
+        <a href="#philosophy">PHILOSOPHY</a>
       </div>
-    </div>
+      <a href="https://chat.squealstudio.ru" class="nav-cta">TRY IT</a>
+    </nav>
 
-    <div class="hero-right fade-up">
-      <canvas id="blob-canvas" role="img" aria-label="Squeal Studio logo"></canvas>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="philosophy">
-  <div class="band-head fade-up">
-    <span class="eyebrow">why small</span>
-    <h2>The industry keeps scaling up. We're scaling down.</h2>
-  </div>
-  <div class="philosophy-cols fade-up">
-    <div class="ph-card">
-      <span class="num">01 — DESIGN</span>
-      <p>Most labs answer every problem with more parameters. We think that solves <strong>"can it do everything"</strong> while ignoring <strong>"can it run where you need it."</strong></p>
-    </div>
-    <div class="ph-card">
-      <span class="num">02 — LANGUAGE</span>
-      <p>drakon_28m uses a 24,001-token custom BPE vocabulary built around Cyrillic — <strong>Russian first</strong>, the language most "multilingual" models treat as a rounding error.</p>
-    </div>
-    <div class="ph-card">
-      <span class="num">03 — DEPLOYMENT</span>
-      <p>A hybrid of <strong>depthwise conv, MinGRU and sparse attention</strong> keeps inference cheap enough for phones, Raspberry Pis, and browser tabs — not just racks in a data center.</p>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="models">
-  <div class="band-head fade-up">
-    <span class="eyebrow">the lineup</span>
-    <h2>drakon_28m</h2>
-  </div>
-  <div class="model-grid">
-    <div class="model-card fade-up">
-      <div class="mhead"><h3 class="violet">base</h3><span class="pill">pretrained</span></div>
-      <p class="desc">Raw pretraining on ~3B tokens of Russian text — education corpora, FineWeb2, Wikipedia, Habr, news and more — no instruction tuning.</p>
-      <div class="spec"><span class="dim">Architecture</span><span>Conv + MinGRU + attention</span></div>
-      <div class="spec"><span class="dim">Hidden size</span><span>448</span></div>
-      <div class="spec"><span class="dim">Layers / heads</span><span>12 / 8 (every 3rd = attn)</span></div>
-      <div class="spec"><span class="dim">Eval perplexity</span><span>22.0</span></div>
-      <a href="https://huggingface.co/Squeal-Studio/drakon_28m-base" target="_blank" class="link violet">View on Hugging Face ↗</a>
-    </div>
-    <div class="model-card instruct fade-up">
-      <div class="mhead"><h3 class="signal">instruct</h3><span class="pill">chat-tuned</span></div>
-      <p class="desc">Fine-tuned from base on ~59K Russian instruction examples to follow instructions and hold a conversation. Experimental — expect mistakes.</p>
-      <div class="spec"><span class="dim">Base model</span><span>drakon_28m-base</span></div>
-      <div class="spec"><span class="dim">Context</span><span>1,024 tokens</span></div>
-      <div class="spec"><span class="dim">Runs on</span><span>CPU, edge, browser</span></div>
-      <div class="spec"><span class="dim">License</span><span>Apache 2.0</span></div>
-      <a href="https://huggingface.co/Squeal-Studio/drakon_28m-instruct" target="_blank" class="link signal">View on Hugging Face ↗</a>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="try">
-  <div class="try-grid">
-    <div class="try-copy fade-up">
-      <span class="eyebrow">moved</span>
-      <h2 style="margin-top:14px;">Moved to chat.squealstudio.ru</h2>
-      <p>The in-browser demo no longer lives on this page. Chat with drakon_28m on its own home instead.</p>
-      <div class="hero-ctas" style="margin-top:24px;">
-        <a href="https://chat.squealstudio.ru" class="btn primary">Open chat.squealstudio.ru ↗</a>
+    <div class="hero-grid">
+      <div class="hero-left fade-up">
+        <h1>
+          Small models.<br />
+          Real speech.<br />
+          No cloud.
+        </h1>
+        <p class="lede">
+          Squeal Studio builds Russian-first language models small enough to
+          run on the device already in your pocket. No API key, no data
+          center, no bill that scales with usage.
+        </p>
+        <div class="hero-ctas">
+          <div class="hero-tilt-wrap">
+            <a href="https://chat.squealstudio.ru" class="btn primary hero-tilt-btn">Try it in your browser</a>
+          </div>
+          <a href="#models" class="btn ghost">
+            <span class="ghost-label">See the models</span>
+            <span class="ghost-fill" aria-hidden="true">See the models</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b class="signal">58M</b><span>parameters</span></div>
+          <div class="stat"><b>2,048</b><span>token context</span></div>
+          <div class="stat"><b class="violet">Apache 2.0</b><span>license</span></div>
+        </div>
       </div>
     </div>
-    <div class="term fade-up">
-      <div class="term-top">
-        <span>drakon_28m-instruct</span>
-        <span class="dim">chat.squealstudio.ru</span>
+  </section>
+
+  <section class="band" id="philosophy">
+    <div class="band-head fade-up">
+      <span class="eyebrow">why small</span>
+      <h2>The industry keeps scaling up. We're scaling down.</h2>
+    </div>
+    <div class="philosophy-cols fade-up">
+      <div class="ph-card">
+        <img src="assets/img/banner-01-design.svg" alt="01 · DESIGN" class="ph-banner" />
+        <span class="num">01 · DESIGN</span>
+        <p>
+          Most labs answer every problem with more parameters. We think that
+          solves <strong>“can it do everything”</strong> while
+          ignoring <strong>“can it run where you need it.”</strong>
+        </p>
       </div>
-      <div class="term-body">
-        <div class="term-status"><span class="violet">●</span> moved — demo mode removed from this site</div>
-        <div id="outputLine">→ <a href="https://chat.squealstudio.ru" class="violet">chat.squealstudio.ru</a></div>
+      <div class="ph-card">
+        <img src="assets/img/banner-02-language.svg" alt="02 · LANGUAGE" class="ph-banner" />
+        <span class="num">02 · LANGUAGE</span>
+        <p>
+          drakon_58m uses a 24,064-token custom BPE vocabulary built around
+          Cyrillic: <strong>Russian first</strong>, the language most
+          “multilingual” models treat as a rounding error.
+        </p>
+      </div>
+      <div class="ph-card">
+        <img src="assets/img/banner-03-deployment.svg" alt="03 · DEPLOYMENT" class="ph-banner" />
+        <span class="num">03 · DEPLOYMENT</span>
+        <p>
+          A hybrid of <strong>depthwise conv, MinGRU and sparse attention</strong>
+          keeps inference cheap enough for phones, Raspberry Pis, and browser
+          tabs, not just racks in a data center.
+        </p>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<footer>
-  <span>© 2026 SQUEAL STUDIO — EDGE-FIRST, RU-FOUNDED</span>
-  <div class="footer-links">
-    <a href="https://huggingface.co/Squeal-Studio/drakon_28m-base" target="_blank">base ↗</a>
-    <a href="https://huggingface.co/Squeal-Studio/drakon_28m-instruct" target="_blank">instruct ↗</a>
-    <a href="https://huggingface.co/Squeal-Studio" target="_blank">huggingface ↗</a>
-  </div>
-</footer>
+  <section class="band" id="models">
+    <div class="band-head lineup-head fade-up">
+      <div>
+        <span class="eyebrow">the lineup</span>
+        <h2>drakon_58m</h2>
+      </div>
+      <p class="lineup-meta">
+        58M params · Conv + MinGRU + attn (18L / 9H) · 2,048 ctx · Apache 2.0
+      </p>
+    </div>
+    <div class="model-grid">
+      <div class="model-card fade-up">
+        <img src="assets/img/lineup-base.svg" alt="drakon_58m base token wave visual" class="model-banner" />
+        <div class="mhead">
+          <h3>base</h3>
+          <span class="model-role violet">PRETRAINED</span>
+        </div>
+        <p class="desc">
+          Raw pretraining on <strong>~10.1B tokens</strong> (2 epochs) of
+          Russian-first text (FineWeb2, Wikipedia, Habr, news), with
+          <strong>no instruction tuning</strong>.
+        </p>
+        <div class="model-foot">
+          <div class="model-stats">
+            <div class="mstat"><b>~10.1B</b><span>total tokens</span></div>
+            <div class="mstat"><b>16.1</b><span>eval perplexity</span></div>
+          </div>
+          <a href="https://huggingface.co/Squeal-Studio/drakon_58m-base" target="_blank" rel="noreferrer" class="model-cta">Hugging Face ↗</a>
+        </div>
+      </div>
 
-<script src="script.js"></script>
+      <div class="model-card instruct fade-up">
+        <img src="assets/img/lineup-instruct.svg" alt="drakon_58m instruct dialogue pulses visual" class="model-banner" />
+        <div class="mhead">
+          <h3>instruct</h3>
+          <span class="model-role signal">IN PROGRESS</span>
+        </div>
+        <p class="desc">
+          Instruction-tuned (SFT) version of <strong>drakon_58m-base</strong>
+          to follow prompts and hold a chat. <strong>In progress</strong>:
+          weights coming soon.
+        </p>
+        <div class="model-foot">
+          <div class="model-stats">
+            <div class="mstat"><b>SFT</b><span>in progress</span></div>
+            <div class="mstat"><b>from base</b><span>drakon_58m-base</span></div>
+          </div>
+          <a href="https://huggingface.co/Squeal-Studio" target="_blank" rel="noreferrer" class="model-cta">Hugging Face ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <section class="band" id="try">
+    <div class="try-grid">
+      <div class="try-copy fade-up">
+        <span class="eyebrow">moved</span>
+        <h2 style="margin-top:14px">Moved to chat.squealstudio.ru</h2>
+        <p>
+          The in-browser demo no longer lives on this page. Chat with
+          drakon_58m on its own home instead.
+        </p>
+        <div class="hero-ctas" style="margin-top:24px">
+          <div class="hero-tilt-wrap">
+            <a href="https://chat.squealstudio.ru" class="btn primary hero-tilt-btn">Open chat.squealstudio.ru ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="term fade-up">
+        <div class="term-top">
+          <span>drakon_58m</span>
+          <span class="dim">chat.squealstudio.ru</span>
+        </div>
+        <div class="term-body">
+          <div class="term-status">
+            <span class="violet">●</span> moved: demo mode removed from this site
+          </div>
+          <div id="outputLine">→ <a href="https://chat.squealstudio.ru" class="violet">chat.squealstudio.ru</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 SQUEAL STUDIO · EDGE-FIRST, RU-FOUNDED</span>
+    <div class="footer-links">
+      <a href="https://huggingface.co/Squeal-Studio/drakon_58m-base" target="_blank" rel="noreferrer">base ↗</a>
+      <a href="https://huggingface.co/Squeal-Studio" target="_blank" rel="noreferrer">instruct ↗</a>
+      <a href="https://huggingface.co/Squeal-Studio" target="_blank" rel="noreferrer">huggingface ↗</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
