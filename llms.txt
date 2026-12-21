@@ -12,13 +12,6 @@ Key facts:
 
 ## Site map
 
-- [Home](https://squealstudio.ru/): Single-page site. Sections in order:
-  - Hero (top of page): tagline "Small models. Real speech. No cloud.", summary stats (58M parameters, 2,048 token context, Apache 2.0), buttons "Try it in your browser" (→ chat.squealstudio.ru) and "See the models" (→ #models).
-  - [#philosophy](https://squealstudio.ru/#philosophy): "Why small", three points. 01 Design: small models target "can it run where you need it" rather than "can it do everything". 02 Language: a custom Cyrillic-oriented 24,064-token BPE vocabulary, Russian first. 03 Deployment: the hybrid conv + MinGRU + sparse attention architecture keeps inference cheap enough for phones, Raspberry Pi and browser tabs.
-  - [#models](https://squealstudio.ru/#models): Model lineup for drakon_58m base and instruct (in progress) with specs and links to Hugging Face.
-  - [#try](https://squealstudio.ru/#try): "Moved to chat.squealstudio.ru" notice with a link to the chat. No demo runs on the main site.
-  - Footer: links to the base model, instruct and the Hugging Face organization.
-- [Chat](https://chat.squealstudio.ru): Chat interface for trying the model in the browser.
 - [sitemap.xml](https://squealstudio.ru/sitemap.xml): XML sitemap (only the home page).
 - [llms.txt](https://squealstudio.ru/llms.txt): This file.
 
